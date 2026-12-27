@@ -1,0 +1,11 @@
+{
+  "projects": { "default": "damietta-port-3d-2026" },
+  "targets": {
+    "damietta-port-3d-2026": {
+      "hosting": {
+        "main": ["damietta-port"],
+        "legacy": ["damietta-port-3d-2026"]
+      }
+    }
+  }
+}
